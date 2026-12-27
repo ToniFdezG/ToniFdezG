@@ -33,7 +33,7 @@ En **Grupo Tragsa** coordino un **equipo de 15 personas** que desarrolla herrami
 Diseño sistemas de IA, evalúo la viabilidad de los proyectos y valido cada entrega con los usuarios.
 
 **Becario de la Fundación SEPI · Grupo Tragsa** · Nov 2023 – Oct 2024  
-Evalué la clasificación de puntos 3D en zonas urbanas, rurales y de montaña.
+Implementé y entrené un modelo Point Transformer para clasificar puntos 3D captados mediante LiDAR aéreo. Evalué su rendimiento con datos de zonas urbanas, rurales y de montaña.
 
 **Prácticas en ciencia de datos · Aitalentum** · Abr – Jul 2023  
 Comparé predicciones de precios de materias primas con ARIMA y LSTM para orientar las compras.

@@ -33,7 +33,7 @@ I lead a **team of 15 at Grupo Tragsa** building AI and automation tools for ove
 I design AI systems, assess project feasibility and test each release with users.
 
 **SEPI Foundation Trainee · Grupo Tragsa** · Nov 2023 – Oct 2024  
-I evaluated 3D point classification across urban, rural and mountainous terrain.
+I implemented and trained a Point Transformer model to classify 3D points in airborne LiDAR scans. I evaluated its performance on data from urban, rural and mountainous areas.
 
 **Data Science Intern · Aitalentum** · Apr – Jul 2023  
 I compared ARIMA and LSTM forecasts of commodity prices to guide purchasing decisions.
