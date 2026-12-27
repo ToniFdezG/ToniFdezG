@@ -23,7 +23,7 @@ En **Grupo Tragsa** coordino un **equipo de 15 personas** que desarrolla herrami
     <source media="(prefers-color-scheme: dark) and (max-width: 745px)" srcset="assets/portfolio-es-mobile-dark.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-es-dark.svg">
     <source media="(max-width: 745px)" srcset="assets/portfolio-es-mobile.svg">
-    <img src="assets/portfolio-es.svg" width="100%" alt="Puse en producción un asistente de contratación con citas, lideré la clasificación LiDAR a escala nacional (F1 del 92 % y el triple de velocidad de inferencia en pruebas) y desarrollé modelos de detección de cultivos leñosos (F1 del 94 % en Valencia) y predicción de plagas. También desarrollo un planificador de viajes.">
+    <img src="assets/portfolio-es.svg" width="100%" alt="Contratación pública (2026). Desplegué un asistente que propone criterios sociales y ambientales y cita sus fuentes. LiDAR a escala nacional (2023–2024). Lideré la clasificación de puntos del PNOA. En pruebas alcanzamos un F1 del 92 % y triplicamos la velocidad de inferencia. IA en agricultura (2025). Detecté cultivos leñosos en Valencia con un F1 del 94 % y desarrollé un modelo de predicción de plagas. Planificador de viajes (2025–Actualidad). Desarrollo una herramienta que combina visitas, reservas, horarios y tiempos de desplazamiento.">
   </picture>
 </p>
 

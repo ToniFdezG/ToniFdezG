@@ -23,7 +23,7 @@ I lead a **team of 15 at Grupo Tragsa** building AI and automation tools for ove
     <source media="(prefers-color-scheme: dark) and (max-width: 745px)" srcset="assets/portfolio-en-mobile-dark.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-en-dark.svg">
     <source media="(max-width: 745px)" srcset="assets/portfolio-en-mobile.svg">
-    <img src="assets/portfolio-en.svg" width="100%" alt="I deployed a procurement assistant that cites its sources, led nationwide LiDAR classification in Spain (92% F1 and threefold inference speed in benchmark tests) and built models for woody crop detection (94% F1 in Valencia) and pest forecasting. I am also building a trip planner.">
+    <img src="assets/portfolio-en.svg" width="100%" alt="Public procurement (2026). I deployed an assistant that suggests social and environmental criteria and cites its sources. Nationwide LiDAR (2023–2024). I led point cloud classification for Spain’s PNOA. We reached 92% F1 and tripled inference speed in tests. Agricultural modelling (2025). I detected woody crops in Valencia with 94% F1 and built a model to forecast pest trends. Trip planner (2025–Present). I’m building a planner that fits visits around bookings, opening hours and travel times.">
   </picture>
 </p>
 
