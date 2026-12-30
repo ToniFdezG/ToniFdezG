@@ -23,7 +23,7 @@ Leadership of a **15-person team at Grupo Tragsa** developing AI and automation 
     <source media="(prefers-color-scheme: dark) and (max-width: 745px)" srcset="assets/portfolio-en-mobile-dark.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-en-dark.svg">
     <source media="(max-width: 745px)" srcset="assets/portfolio-en-mobile.svg">
-    <img src="assets/portfolio-en.svg" width="100%" alt="Public procurement (2026). Deployment of a RAG assistant that suggests social and environmental criteria for tenders and cites its sources. Nationwide LiDAR (2023–2024). Coordination of point cloud classification for Spain’s PNOA. Tests showed 92% F1 and a threefold increase in inference speed. Agricultural modelling (2025). Detection of woody crops in Valencia with 94% F1 and pest forecasting based on weather data and crop variety. Trip planner (2025–Present). Development of a planner that fits visits around bookings and opening hours, accounting for walking, transit and waiting times.">
+    <img src="assets/portfolio-en.svg" width="100%" alt="Public procurement (2026). Deployment of a RAG assistant that suggests social and environmental criteria for tenders and cites its sources. Nationwide LiDAR (2023–2024). Development of an AI system to classify LiDAR point clouds for Spain’s PNOA. In tests, the system achieved 92% F1 and tripled inference speed. Agricultural modelling (2025). Detection of woody crops in Valencia with 94% F1 and pest forecasting based on weather data and crop variety. Trip planner (2025–Present). Development of a planner that fits visits around bookings and opening hours, accounting for walking, transit and waiting times.">
   </picture>
 </p>
 
