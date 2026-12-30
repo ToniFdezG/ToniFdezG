@@ -27,6 +27,17 @@ En **Grupo Tragsa** coordino un **equipo de 15 personas** que desarrolla herrami
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://github.com/ToniFdezG/viafold">
+    <picture>
+      <source media="(prefers-color-scheme: dark) and (max-width: 745px)" srcset="assets/viafold-es-mobile-dark.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/viafold-es-dark.svg">
+      <source media="(max-width: 745px)" srcset="assets/viafold-es-mobile.svg">
+      <img src="assets/viafold-es.svg" width="100%" alt="Viafold (2026–Actualidad). Desarrollo un motor de rutas de código abierto en Rust que calcula matrices de tiempos de viaje, accesibilidad e itinerarios detallados con un solo grafo de OpenStreetMap y GTFS. Ver Viafold en GitHub.">
+    </picture>
+  </a>
+</p>
+
 ## Experiencia profesional
 
 **Ingeniero de IA · Grupo Tragsa** · Oct 2024 – Actualidad  

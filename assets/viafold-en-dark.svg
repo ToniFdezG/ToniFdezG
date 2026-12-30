@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="868" height="147" viewBox="0 0 868 147" role="img">
+  <title>Viafold (2026–Present)</title>
+  <desc>Viafold (2026–Present). I built an open-source routing engine in Rust that uses one OpenStreetMap and GTFS graph for travel-time matrices, accessibility analysis and detailed journeys. View Viafold on GitHub.</desc>
+  <rect x="0.6" y="0.6" width="866.8" height="145.8" rx="8" fill="#121d2e" stroke="#354863" stroke-width="1.2"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="20" y="32" font-size="19" font-weight="700" fill="#e6edf9">Viafold</text>
+    <path d="M93 31l10-10m-9 0h9v9" fill="none" stroke="#93bcf5" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="848" y="31" font-size="15" font-weight="700" fill="#adbfda" text-anchor="end">2026–Present</text>
+    <g font-size="15.65" fill="#cad6ea">
+      <text x="20" y="59">I built an open-source routing engine in Rust. It uses a single graph to</text>
+      <text x="20" y="79">compute travel-time matrices, measure access to jobs and plan detailed</text>
+      <text x="20" y="99">journeys on foot, by bike, by car or by public transport.</text>
+    </g>
+    <text x="20" y="130" font-size="13.85" font-weight="700" fill="#93bcf5">Rust · Python · OpenStreetMap · GTFS</text>
+    <g transform="translate(604 32) scale(0.98)" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M7 62 12 37 32 32 48 13 78 8 103 16 127 5 152 14 188 13 198 30 215 36 208 58 194 67 179 89 148 87 129 103 100 94 76 104 54 88 22 91 19 75Z" fill="#193047" stroke="#4b879e" stroke-width="1.2"/>
+      <path d="M29 64 37 46 58 33 76 19 105 27 133 16 155 23 182 24 193 39 186 54 165 65 156 78 126 78 106 88 80 78 60 81 42 73Z" fill="#1a4460" stroke="#4b879e" stroke-width="1.1"/>
+      <path d="M53 56 70 46 84 32 107 37 128 27 149 31 164 45 150 56 132 58 120 70 96 65 76 71 60 66Z" fill="#1b5962" stroke="#54d8c6" stroke-width="1.2"/>
+      <path d="M17 56 45 56 66 37 104 37 138 66 168 66 187 85M29 84 54 59 92 59 110 42 135 42 153 23 194 23M50 20 80 47 80 79 96 94M97 17 128 47 128 75 153 96M166 23 182 42 182 63M8 67 43 67 71 92" fill="none" stroke="#4b879e" stroke-width="1.25" opacity=".8"/>
+      <path d="M31 76 69 76 107 38 143 38 170 65 197 65M84 23 122 61 146 61 167 82" stroke="#121d2e" fill="none" stroke-width="7"/>
+      <path d="M31 76 69 76 107 38 143 38 170 65 197 65" stroke="#a2c6fc" fill="none" stroke-width="3.6"/>
+      <path d="M84 23 122 61 146 61 167 82" stroke="#54d8c6" fill="none" stroke-width="3.6"/>
+      <g fill="#121d2e" stroke="#a2c6fc" stroke-width="2.3">
+        <circle cx="31" cy="76" r="4.3"/><circle cx="69" cy="76" r="3.4"/><circle cx="143" cy="38" r="3.4"/><circle cx="170" cy="65" r="3.4"/><circle cx="197" cy="65" r="4.3"/>
+      </g>
+      <g fill="#121d2e" stroke="#54d8c6" stroke-width="2.3">
+        <circle cx="84" cy="23" r="4.3"/><circle cx="122" cy="61" r="3.4"/><circle cx="146" cy="61" r="3.4"/><circle cx="167" cy="82" r="4.3"/>
+      </g>
+      <circle cx="103" cy="42" r="6.8" fill="#121d2e" stroke="#e6edf9" stroke-width="2.6"/>
+      <circle cx="103" cy="42" r="3.1" fill="#ffcc7b"/>
+    </g>
+  </g>
+</svg>

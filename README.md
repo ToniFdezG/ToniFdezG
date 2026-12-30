@@ -27,6 +27,17 @@ I lead a **team of 15 at Grupo Tragsa** building AI and automation tools for ove
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://github.com/ToniFdezG/viafold">
+    <picture>
+      <source media="(prefers-color-scheme: dark) and (max-width: 745px)" srcset="assets/viafold-en-mobile-dark.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/viafold-en-dark.svg">
+      <source media="(max-width: 745px)" srcset="assets/viafold-en-mobile.svg">
+      <img src="assets/viafold-en.svg" width="100%" alt="Viafold (2026–Present). I built an open-source routing engine in Rust that uses one OpenStreetMap and GTFS graph for travel-time matrices, accessibility analysis and detailed journeys. View Viafold on GitHub.">
+    </picture>
+  </a>
+</p>
+
 ## Experience
 
 **AI Engineer · Grupo Tragsa** · Oct 2024 – Present  
