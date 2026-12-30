@@ -14,7 +14,7 @@
   <a href="README.es.md">Español</a>
 </p>
 
-I lead a **team of 15 at Grupo Tragsa** building AI and automation tools for over **200 users**. I work with language models, computer vision and time series forecasting.
+Leadership of a **15-person team at Grupo Tragsa** developing AI and automation tools for over **200 users**. Areas of focus include language models, computer vision and time series forecasting.
 
 ## Selected projects
 
@@ -23,7 +23,7 @@ I lead a **team of 15 at Grupo Tragsa** building AI and automation tools for ove
     <source media="(prefers-color-scheme: dark) and (max-width: 745px)" srcset="assets/portfolio-en-mobile-dark.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-en-dark.svg">
     <source media="(max-width: 745px)" srcset="assets/portfolio-en-mobile.svg">
-    <img src="assets/portfolio-en.svg" width="100%" alt="Public procurement (2026). I deployed an assistant that suggests social and environmental criteria and cites its sources. Nationwide LiDAR (2023–2024). I led point cloud classification for Spain’s PNOA. We reached 92% F1 and tripled inference speed in tests. Agricultural modelling (2025). I detected woody crops in Valencia with 94% F1 and built a model to forecast pest trends. Trip planner (2025–Present). I’m building a planner that fits visits around bookings, opening hours and travel times.">
+    <img src="assets/portfolio-en.svg" width="100%" alt="Public procurement (2026). Deployment of a RAG assistant that suggests social and environmental criteria for tenders and cites its sources. Nationwide LiDAR (2023–2024). Coordination of point cloud classification for Spain’s PNOA. Tests showed 92% F1 and a threefold increase in inference speed. Agricultural modelling (2025). Detection of woody crops in Valencia with 94% F1 and pest forecasting based on weather data and crop variety. Trip planner (2025–Present). Development of a planner that fits visits around bookings and opening hours, accounting for walking, transit and waiting times.">
   </picture>
 </p>
 
@@ -33,7 +33,7 @@ I lead a **team of 15 at Grupo Tragsa** building AI and automation tools for ove
       <source media="(prefers-color-scheme: dark) and (max-width: 745px)" srcset="assets/viafold-en-mobile-dark.svg">
       <source media="(prefers-color-scheme: dark)" srcset="assets/viafold-en-dark.svg">
       <source media="(max-width: 745px)" srcset="assets/viafold-en-mobile.svg">
-      <img src="assets/viafold-en.svg" width="100%" alt="Viafold (2026–Present). I built an open-source routing engine in Rust that uses one OpenStreetMap and GTFS graph for travel-time matrices, accessibility analysis and detailed journeys. View Viafold on GitHub.">
+      <img src="assets/viafold-en.svg" width="100%" alt="Viafold (2026–Present). Development of an open-source multimodal routing engine in Rust for travel-time matrices, accessibility analysis and detailed journey planning on a single OpenStreetMap and GTFS graph. View Viafold on GitHub.">
     </picture>
   </a>
 </p>
@@ -41,13 +41,13 @@ I lead a **team of 15 at Grupo Tragsa** building AI and automation tools for ove
 ## Experience
 
 **AI Engineer · Grupo Tragsa** · Oct 2024 – Present  
-I design AI systems, assess project feasibility and test each release with users.
+Design of AI systems, project feasibility assessments and validation of each release with users.
 
 **SEPI Foundation Trainee · Grupo Tragsa** · Nov 2023 – Oct 2024  
-I implemented and trained a Point Transformer model to classify 3D points in airborne LiDAR scans. I evaluated its performance on data from urban, rural and mountainous areas.
+Implementation and training of a Point Transformer model for airborne LiDAR point cloud classification. Performance evaluation across urban, rural and mountainous areas.
 
 **Data Science Intern · Aitalentum** · Apr – Jul 2023  
-I compared ARIMA and LSTM forecasts of commodity prices to guide purchasing decisions.
+Comparison of ARIMA and LSTM models for commodity price forecasting to guide purchasing decisions.
 
 ## Tech stack
 
@@ -168,7 +168,7 @@ I compared ARIMA and LSTM forecasts of commodity prices to guide purchasing deci
 [Transformer models for LiDAR point cloud segmentation](TFM.pdf) · Master’s thesis (PDF, Spanish) · **9.8/10**
 
 **BSc in Mathematics** · University of Murcia, 2023  
-I extended *Proofs from THE BOOK* with two original proofs for my bachelor’s thesis · **9.3/10**
+Bachelor’s thesis extending *Proofs from THE BOOK* with two original proofs · **9.3/10**
 
 ## Certifications & languages
 

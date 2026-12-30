@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="392" height="167" viewBox="0 0 392 167" role="img">
   <title>Viafold (2026–Present)</title>
-  <desc>Viafold (2026–Present). I built an open-source routing engine in Rust that uses one OpenStreetMap and GTFS graph for travel-time matrices, accessibility analysis and detailed journeys. View Viafold on GitHub.</desc>
+  <desc>Viafold (2026–Present). Development of an open-source multimodal routing engine in Rust for travel-time matrices, accessibility analysis and detailed journey planning on a single OpenStreetMap and GTFS graph. View Viafold on GitHub.</desc>
   <rect x="0.6" y="0.6" width="390.8" height="165.8" rx="8" fill="#f8fafd" stroke="#d3dfed" stroke-width="1.2"/>
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="17" y="32" font-size="18.3" font-weight="700" fill="#142b49">Viafold</text>
     <path d="M87 31l10-10m-9 0h9v9" fill="none" stroke="#21589c" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
     <text x="375" y="31" font-size="14.75" font-weight="700" fill="#4b6380" text-anchor="end">2026–Present</text>
     <g font-size="15.45" fill="#344965">
-      <text x="17" y="59">I built a routing engine in Rust that</text>
-      <text x="17" y="79">uses one graph for travel-time</text>
-      <text x="17" y="99">matrices, accessibility analysis</text>
-      <text x="17" y="119">and detailed journeys.</text>
+      <text x="17" y="59">Development of a multimodal</text>
+      <text x="17" y="79">routing engine that uses one graph</text>
+      <text x="17" y="99">for travel-time matrices and</text>
+      <text x="17" y="119">detailed journey planning.</text>
     </g>
     <text x="17" y="150" font-size="13.4" font-weight="700" fill="#21589c">Rust · Python · OpenStreetMap · GTFS</text>
     <g transform="translate(274 44) scale(0.52)" stroke-linejoin="round" stroke-linecap="round">

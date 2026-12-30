@@ -14,7 +14,7 @@
   <a href="README.md">English</a>
 </p>
 
-En **Grupo Tragsa** coordino un **equipo de 15 personas** que desarrolla herramientas de IA y automatización para **más de 200 usuarios**. Trabajo con modelos de lenguaje, visión artificial y predicción de series temporales.
+Coordinación de un **equipo de 15 personas en Grupo Tragsa** dedicado al desarrollo de herramientas de IA y automatización para **más de 200 usuarios**. Especialización en modelos de lenguaje, visión artificial y predicción de series temporales.
 
 ## Proyectos destacados
 
@@ -23,7 +23,7 @@ En **Grupo Tragsa** coordino un **equipo de 15 personas** que desarrolla herrami
     <source media="(prefers-color-scheme: dark) and (max-width: 745px)" srcset="assets/portfolio-es-mobile-dark.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-es-dark.svg">
     <source media="(max-width: 745px)" srcset="assets/portfolio-es-mobile.svg">
-    <img src="assets/portfolio-es.svg" width="100%" alt="Contratación pública (2026). Desplegué un asistente que propone criterios sociales y ambientales y cita sus fuentes. LiDAR a escala nacional (2023–2024). Lideré la clasificación de puntos del PNOA. En pruebas alcanzamos un F1 del 92 % y triplicamos la velocidad de inferencia. IA en agricultura (2025). Detecté cultivos leñosos en Valencia con un F1 del 94 % y desarrollé un modelo de predicción de plagas. Planificador de viajes (2025–Actualidad). Desarrollo una herramienta que combina visitas, reservas, horarios y tiempos de desplazamiento.">
+    <img src="assets/portfolio-es.svg" width="100%" alt="Contratación pública (2026). Despliegue de un asistente RAG que propone criterios sociales y ambientales para licitaciones y cita sus fuentes. LiDAR a escala nacional (2023–2024). Coordinación de la clasificación de nubes de puntos del PNOA. En pruebas, F1 del 92 % y velocidad de inferencia tres veces mayor. IA en agricultura (2025). Detección de cultivos leñosos en Valencia con un F1 del 94 % y predicción de plagas a partir de datos climáticos. Planificador de viajes (2025–Actualidad). Desarrollo de un sistema que organiza visitas según las reservas, los horarios de apertura, los trayectos a pie y en transporte público y los tiempos de espera.">
   </picture>
 </p>
 
@@ -33,7 +33,7 @@ En **Grupo Tragsa** coordino un **equipo de 15 personas** que desarrolla herrami
       <source media="(prefers-color-scheme: dark) and (max-width: 745px)" srcset="assets/viafold-es-mobile-dark.svg">
       <source media="(prefers-color-scheme: dark)" srcset="assets/viafold-es-dark.svg">
       <source media="(max-width: 745px)" srcset="assets/viafold-es-mobile.svg">
-      <img src="assets/viafold-es.svg" width="100%" alt="Viafold (2026–Actualidad). Desarrollo un motor de rutas de código abierto en Rust que calcula matrices de tiempos de viaje, accesibilidad e itinerarios detallados con un solo grafo de OpenStreetMap y GTFS. Ver Viafold en GitHub.">
+      <img src="assets/viafold-es.svg" width="100%" alt="Viafold (2026–Actualidad). Desarrollo de un motor de rutas multimodal de código abierto en Rust para calcular matrices de tiempos de viaje, analizar la accesibilidad y generar itinerarios detallados sobre un único grafo de OpenStreetMap y GTFS. Ver Viafold en GitHub.">
     </picture>
   </a>
 </p>
@@ -41,13 +41,13 @@ En **Grupo Tragsa** coordino un **equipo de 15 personas** que desarrolla herrami
 ## Experiencia profesional
 
 **Ingeniero de IA · Grupo Tragsa** · Oct 2024 – Actualidad  
-Diseño sistemas de IA, evalúo la viabilidad de los proyectos y valido cada entrega con los usuarios.
+Diseño de sistemas de IA, evaluación de la viabilidad de los proyectos y validación de cada entrega con los usuarios.
 
 **Becario de la Fundación SEPI · Grupo Tragsa** · Nov 2023 – Oct 2024  
-Implementé y entrené un modelo Point Transformer para clasificar puntos 3D captados mediante LiDAR aéreo. Evalué su rendimiento con datos de zonas urbanas, rurales y de montaña.
+Implementación y entrenamiento de un modelo Point Transformer para clasificar nubes de puntos captadas mediante LiDAR aéreo. Evaluación del rendimiento en zonas urbanas, rurales y de montaña.
 
 **Prácticas en ciencia de datos · Aitalentum** · Abr – Jul 2023  
-Comparé predicciones de precios de materias primas con ARIMA y LSTM para orientar las compras.
+Comparación de modelos ARIMA y LSTM para predecir precios de materias primas y orientar las decisiones de compra.
 
 ## Tecnologías
 
@@ -168,7 +168,7 @@ Comparé predicciones de precios de materias primas con ARIMA y LSTM para orient
 [Aplicación de modelos transformer en la segmentación de nubes de puntos LiDAR](TFM.pdf) · TFM (PDF) · **9,8/10**
 
 **Grado en Matemáticas** · Universidad de Murcia, 2023  
-En mi TFG amplié *Proofs from THE BOOK* con dos demostraciones originales · **9,3/10**
+Ampliación de *Proofs from THE BOOK* con dos demostraciones originales · TFG · **9,3/10**
 
 ## Certificaciones e idiomas
 

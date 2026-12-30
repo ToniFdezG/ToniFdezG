@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="868" height="147" viewBox="0 0 868 147" role="img">
   <title>Viafold (2026–Actualidad)</title>
-  <desc>Viafold (2026–Actualidad). Desarrollo un motor de rutas de código abierto en Rust que calcula matrices de tiempos de viaje, accesibilidad e itinerarios detallados con un solo grafo de OpenStreetMap y GTFS. Ver Viafold en GitHub.</desc>
+  <desc>Viafold (2026–Actualidad). Desarrollo de un motor de rutas multimodal de código abierto en Rust para calcular matrices de tiempos de viaje, analizar la accesibilidad y generar itinerarios detallados sobre un único grafo de OpenStreetMap y GTFS. Ver Viafold en GitHub.</desc>
   <rect x="0.6" y="0.6" width="866.8" height="145.8" rx="8" fill="#121d2e" stroke="#354863" stroke-width="1.2"/>
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="20" y="32" font-size="19" font-weight="700" fill="#e6edf9">Viafold</text>
     <path d="M93 31l10-10m-9 0h9v9" fill="none" stroke="#93bcf5" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
     <text x="848" y="31" font-size="15" font-weight="700" fill="#adbfda" text-anchor="end">2026–Actualidad</text>
     <g font-size="15.65" fill="#cad6ea">
-      <text x="20" y="59">Desarrollo un motor de rutas de código abierto en Rust. Con un solo grafo</text>
-      <text x="20" y="79">calculo matrices de tiempos de viaje, analizo el acceso al empleo y planifico</text>
-      <text x="20" y="99">itinerarios a pie, en bicicleta, en coche o en transporte público.</text>
+      <text x="20" y="59">Desarrollo de un motor de rutas multimodal de código abierto en Rust.</text>
+      <text x="20" y="79">Un único grafo de OpenStreetMap y GTFS permite calcular matrices de</text>
+      <text x="20" y="99">tiempos de viaje, analizar la accesibilidad y generar itinerarios detallados.</text>
     </g>
     <text x="20" y="130" font-size="13.85" font-weight="700" fill="#93bcf5">Rust · Python · OpenStreetMap · GTFS</text>
     <g transform="translate(604 32) scale(0.98)" stroke-linejoin="round" stroke-linecap="round">
